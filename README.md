@@ -27,26 +27,26 @@ Trent is a high-quality business — 29%+ ROCE, a defensible own-brand D2C model
 
 ```
 Trent_Equity_Research_Report/
-├── Phase1_Thesis/                          <!--Stock selection & thesis framing-->
+├── Phase1_Thesis/                          #Stock selection & thesis framing
 │   ├── Trent_Phase1_Thesis_Memo.docx
 │   └── Trent_phase_1.pdf
-├── Phase2_Financial_Analysis/              <!--5-year standalone financial statement analysis-->
+├── Phase2_Financial_Analysis/              #5-year standalone financial statement analysis
 │   └── Trent_Calculations_Phase_2.xlsx
 │   ├── Trent_Phase2_Financial_Analysis_Memo.docx
 │   └── Trent_phase_2.pdf
-├── Phase3_DCF_Valuation/                   <!--DCF build, Gordon Growth pitfall, exit-multiple cross-check-->
+├── Phase3_DCF_Valuation/                   #DCF build, Gordon Growth pitfall, exit-multiple cross-check
 │   └── Trent_Calculations_phase_3.xlsx
 │   ├── Trent_Phase3_DCF_Valuation_Memo.docx
 │   └── Trent_phase_3.pdf
-├── Phase4_Comps_Analysis/                  <!--Comparable company analysis & exit multiple validation-->
+├── Phase4_Comps_Analysis/                  #Comparable company analysis & exit multiple validation
 │   └── Trent_Calculations_Phase_4.xlsx
 │   ├── Trent_Phase4_Comps_Analysis_Memo.docx
 │   └── Trent_phase_4.pdf
-├── Phase5_Risk_Scenario_and_Tearsheet/     <!--3-scenario DCF sensitivity (Bear/Base/Bull) and one-page summary of thesis, financials, scenario analysis, peer comps-->
+├── Phase5_Risk_Scenario_and_Tearsheet/     #3-scenario DCF sensitivity (Bear/Base/Bull) and one-page summary of thesis, financials, scenario analysis, peer comps
 │   ├── Trent_Phase5_Risk_Scenario_Memo.docx
 │   └── Trent_Tearsheet.docx
-├── Trent_Calculations.xlsx                 <!--Full financial model: DCF, comps, scenario analysis, all assumptions-->
-├── Trent_Equity_Research_Report.docx       <!--Full 9-page sell-side-style initiation of coverage report-->
+├── Trent_Calculations.xlsx                 #Full financial model: DCF, comps, scenario analysis, all assumptions
+├── Trent_Equity_Research_Report.docx       #Full 9-page sell-side-style initiation of coverage report
 └── README.md
 ```
 
