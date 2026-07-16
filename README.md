@@ -25,6 +25,7 @@ Trent is a high-quality business — 29%+ ROCE, a defensible own-brand D2C model
 
 ## Repository Contents
 
+```
 Trent_Equity_Research_Report/
 ├── Phase1_Thesis/                          <!--Stock selection & thesis framing-->
 │   ├── Trent_Phase1_Thesis_Memo.docx
@@ -47,6 +48,7 @@ Trent_Equity_Research_Report/
 ├── Trent_Calculations.xlsx                 <!--Full financial model: DCF, comps, scenario analysis, all assumptions-->
 ├── Trent_Equity_Research_Report.docx       <!--Full 9-page sell-side-style initiation of coverage report-->
 └── README.md
+```
 
 ---
 
